@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Punto 2: un carrito de compras</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>¡Carrito de compras!</h1>
+
+    <div class="productos">
+        <div class="producto">
+            <h2>Blusa</h2>
+            <p>Precio: $<span class="precio">10</span></p>
+            <button onclick="agregarAlCarrito('Blusa', 10)">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <h2>Medias</h2>
+            <p>Precio: $<span class="precio">5</span></p>
+            <button onclick="agregarAlCarrito('Medias', 5)">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <h2>Listón</h2>
+            <p>Precio: $<span class="precio">35</span></p>
+            <button onclick="agregarAlCarrito('Listón', 35)">Agregar al carrito</button>
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="resumen">
+        <p >Este es tu total! <span id="totalItems">0</span></p>
+        <p>Precio final: <span id="totalPrecio">0</span></p>
+        <button id="vaciar" onclick="vaciarCarrito()">Vaciar carrito</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
