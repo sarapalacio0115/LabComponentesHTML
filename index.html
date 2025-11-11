@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>¡Punto uno! Encuestas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Encuesta de Intereses</h1>
+    <br>
+    <p>¿Por cuál de estos temas te gustaría votar?</p>
+
+    <div class="opcion">
+      <button onclick="votar('web')">Diseño Web</button>
+      <span>Conteo: <span id="votos-web">0</span></span>
+    </div>
+
+    <div class="opcion">
+      <button onclick="votar('js')">JavaScript</button>
+      <span>Conteo: <span id="votos-js">0</span></span>
+    </div>
+
+    <div class="opcion">
+      <button onclick="votar('bd')">Bases de Datos</button>
+      <span>Conteo: <span id="votos-bd">0</span></span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
